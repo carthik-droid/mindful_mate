@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "584560161081",
+    "project_id": "mindfulmate-2",
+    "storage_bucket": "mindfulmate-2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:584560161081:android:6533ca6aa018854a40b8e8",
+        "android_client_info": {
+          "package_name": "com.example.mindful_mate"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC2Uiq6145FZHy_DQIrzepxOU7vu6HU4Dg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

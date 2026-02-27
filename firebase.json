@@ -1,0 +1,39 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "mindfulmate-2",
+          "appId": "1:584560161081:android:6533ca6aa018854a40b8e8",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "mindfulmate-2",
+          "configurations": {
+            "android": "1:584560161081:android:6533ca6aa018854a40b8e8",
+            "ios": "1:584560161081:ios:8d8314b10df8ecd440b8e8",
+            "macos": "1:584560161081:ios:8d8314b10df8ecd440b8e8",
+            "web": "1:584560161081:web:6079a7e41029f07940b8e8",
+            "windows": "1:584560161081:web:6079a7e41029f07940b8e8"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}
